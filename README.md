@@ -15,6 +15,10 @@ Hier heb ik de Crazy 8 toegepast om te kijken wat ik wil maken voor mijn Digital
 
 
 23 nov
+
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/9a2d20ee-8960-49b5-b446-1c487aa2bd79" />
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/f33dc023-59e2-4972-afbb-0530adb8e931" />
+
 25 nov
 Hier heb ik een moodboard gemaakt 
 <img width="1022" height="817" alt="image" src="https://github.com/user-attachments/assets/1c5fb5df-fad1-447c-bad5-6f1124b0a1ff" />
