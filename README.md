@@ -13,6 +13,11 @@ Voor dit project wil ik HTML, CSS en JavaScript gebruiken. HTML gebruik ik voor 
 Hier heb ik de Crazy 8 toegepast om te kijken wat ik wil maken voor mijn Digital Garden. Liz, Hanaa en Shaijah vonden allebei nummer 2 en 7 goed. Daarom ga ik kijken of ik beide ideeën kan maken.
 20 nov 
 
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/b3ba581d-8a83-49c7-843c-aeeb41527ce3" />
+
+
+<img width="2048" height="782" alt="image" src="https://github.com/user-attachments/assets/813fd5df-7210-4563-ba2d-04a07caac7d9" />
+
 
 23 nov
 
