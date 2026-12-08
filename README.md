@@ -29,6 +29,8 @@ Bij de eerste opdracht heb ik geprobeerd de voorbeelden na te maken, maar dan me
 
 Sommige vlaggen zijn bijna perfect gelukt en bij andere zijn de kleuren net een andere tint. Dat maakt voor mij niet zoveel uit. Het belangrijkste is dat ik de theorie begrijp en weet hoe ik deze technieken met CSS kan gebruiken.
 
+Bij de laatste had ik ook 2 van de animaties gemaakt maar ik weet zelf niet hoe ik het in github moet gaan plaatsen lol
+
 <img width="1917" height="810" alt="1" src="https://github.com/user-attachments/assets/6fe0ca6f-d501-4d90-9881-421e70f9546e" />
 <img width="1627" height="602" alt="3" src="https://github.com/user-attachments/assets/51fd3a9b-41f9-4719-8e70-3741fd11be3c" />
 <img width="1695" height="605" alt="2" src="https://github.com/user-attachments/assets/2382fec9-c35f-4f4e-8071-05ff339fe96c" />
