@@ -8,9 +8,9 @@ Otome Game Inspired
 Omdat ik mijn hele leven al een beetje fan ben van otome games wilde ik dit idee gebruiken voor mijn Digital Garden. Japanse otome games zijn games die in Japan zijn ontstaan. In deze games maak je verschillende keuzes waardoor je een bepaalde route of verhaal krijgt.
 Ik wilde daarom een kleine eigen versie maken waarin ik mijn favoriete dingen kan verwerken. De gebruiker kan bijvoorbeeld keuzes maken en op basis daarvan verandert het scherm of komt er een ander karakter/verhaal tevoorschijn. Ik wil het simpel houden maar wel een beetje laten voelen als een echte otome game.
 Voor dit project wil ik HTML, CSS en JavaScript gebruiken. HTML gebruik ik voor de basis van de pagina, CSS voor het uiterlijk en JavaScript om de keuzes en veranderingen op de pagina te laten werken.
-____________________________________________________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________________________________________________
 18 nov 
-____________________________________________________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________________________________________________
 Visual Research
 
 Tijdens deze les hebben we visueel onderzoek gedaan. We moesten posters zoeken die passen bij de sfeerwoorden van ons idee voor de Digital Garden. Deze posters hebben we verzameld en in Miro gezet.
@@ -81,8 +81,20 @@ Hier heb ik een moodboard gemaakt
 
 27 nov 
 
-
-
-
-
 30 nov
+
+
+
+___________________________________________________________________________________________________________________________________________________________________
+7 dec
+___________________________________________________________________________________________________________________________________________________________________
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/fc64d5c3-45e5-464a-a827-7d7c4fb1eb4b" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/849591e8-1afa-4929-8ba5-7a3e3f0a9a00" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/60b69e9f-bca9-4b16-8c53-1d5a2807d9a8" />
+
+
+
+
+
+
+
