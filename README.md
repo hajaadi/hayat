@@ -1,4 +1,4 @@
-<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/91867028-e14e-49c7-b87a-fd94a2cccf2d" />9 nov 
+9 nov 
 12 nov
 13 nov
 
@@ -11,6 +11,39 @@ Voor dit project wil ik HTML, CSS en JavaScript gebruiken. HTML gebruik ik voor 
 18 nov 
 <img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/810c0b4c-a4ad-4b66-beba-039ab3aebd3d" />
 Hier heb ik de Crazy 8 toegepast om te kijken wat ik wil maken voor mijn Digital Garden. Liz, Hanaa en Shaijah vonden allebei nummer 2 en 7 goed. Daarom ga ik kijken of ik beide ideeën kan maken.
+
+
+
+
+
+
+
+
+____________________________________________________________________________________________________________________________________________________________________
+
+Practicum mooie kleuren en gradients:
+____________________________________________________________________________________________________________________________________________________________________
+Na de les ging ik voor het eerst en meteen voor het laatst naar een practicum. Het practicum ging over kleuren spelen en vooral over het aanpassen van vormen en kleuren met CSS, zoals gradients.
+
+Bij de eerste opdracht heb ik geprobeerd de voorbeelden na te maken, maar dan met een andere volgorde van kleuren. Daarna moesten we proberen om acht verschillende vlaggen te maken. Ik heb uiteindelijk de vlaggen van Nigeria, Frankrijk, Nederland, Colombia, Japan, België, Duitsland en Zweden geprobeerd te maken.
+
+Sommige vlaggen zijn bijna perfect gelukt en bij andere zijn de kleuren net een andere tint. Dat maakt voor mij niet zoveel uit. Het belangrijkste is dat ik de theorie begrijp en weet hoe ik deze technieken met CSS kan gebruiken.
+
+<img width="1917" height="810" alt="1" src="https://github.com/user-attachments/assets/6fe0ca6f-d501-4d90-9881-421e70f9546e" />
+<img width="1627" height="602" alt="3" src="https://github.com/user-attachments/assets/51fd3a9b-41f9-4719-8e70-3741fd11be3c" />
+<img width="1695" height="605" alt="2" src="https://github.com/user-attachments/assets/2382fec9-c35f-4f4e-8071-05ff339fe96c" />
+____________________________________________________________________________________________________________________________________________________________________
+
+
+
+
+
+
+
+
+
+
+
 20 nov 
 
 <img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/b3ba581d-8a83-49c7-843c-aeeb41527ce3" />
