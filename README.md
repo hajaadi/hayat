@@ -8,9 +8,20 @@ Otome Game Inspired
 Omdat ik mijn hele leven al een beetje fan ben van otome games wilde ik dit idee gebruiken voor mijn Digital Garden. Japanse otome games zijn games die in Japan zijn ontstaan. In deze games maak je verschillende keuzes waardoor je een bepaalde route of verhaal krijgt.
 Ik wilde daarom een kleine eigen versie maken waarin ik mijn favoriete dingen kan verwerken. De gebruiker kan bijvoorbeeld keuzes maken en op basis daarvan verandert het scherm of komt er een ander karakter/verhaal tevoorschijn. Ik wil het simpel houden maar wel een beetje laten voelen als een echte otome game.
 Voor dit project wil ik HTML, CSS en JavaScript gebruiken. HTML gebruik ik voor de basis van de pagina, CSS voor het uiterlijk en JavaScript om de keuzes en veranderingen op de pagina te laten werken.
+____________________________________________________________________________________________________________________________________________________________________
 18 nov 
+____________________________________________________________________________________________________________________________________________________________________
+
 <img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/810c0b4c-a4ad-4b66-beba-039ab3aebd3d" />
 Hier heb ik de Crazy 8 toegepast om te kijken wat ik wil maken voor mijn Digital Garden. Liz, Hanaa en Shaijah vonden allebei nummer 2 en 7 goed. Daarom ga ik kijken of ik beide ideeën kan maken.
+
+<img width="1312" height="590" alt="4" src="https://github.com/user-attachments/assets/6c4a9afd-a893-47b8-afda-7556ef3550de" />
+<img width="696" height="752" alt="5" src="https://github.com/user-attachments/assets/09fa9c04-2f2c-4876-9f67-9cd721d6406b" />
+
+
+
+
+
 
 
 
