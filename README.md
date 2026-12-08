@@ -12,11 +12,11 @@ ________________________________________________________________________________
 18 nov 
 ____________________________________________________________________________________________________________________________________________________________________
 
-<img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/810c0b4c-a4ad-4b66-beba-039ab3aebd3d" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/810c0b4c-a4ad-4b66-beba-039ab3aebd3d" />
 Hier heb ik de Crazy 8 toegepast om te kijken wat ik wil maken voor mijn Digital Garden. Liz, Hanaa en Shaijah vonden allebei nummer 2 en 7 goed. Daarom ga ik kijken of ik beide ideeën kan maken.
 
-<img width="150" height="200" alt="4" src="https://github.com/user-attachments/assets/6c4a9afd-a893-47b8-afda-7556ef3550de" />
-<img width="150" height="200" alt="5" src="https://github.com/user-attachments/assets/09fa9c04-2f2c-4876-9f67-9cd721d6406b" />
+<img width="500" height="500" alt="4" src="https://github.com/user-attachments/assets/6c4a9afd-a893-47b8-afda-7556ef3550de" />
+<img width="500" height="500" alt="5" src="https://github.com/user-attachments/assets/09fa9c04-2f2c-4876-9f67-9cd721d6406b" />
 
 
 
