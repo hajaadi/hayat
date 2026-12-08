@@ -11,10 +11,13 @@ Voor dit project wil ik HTML, CSS en JavaScript gebruiken. HTML gebruik ik voor 
 ____________________________________________________________________________________________________________________________________________________________________
 18 nov 
 ____________________________________________________________________________________________________________________________________________________________________
+Visual Research
+
+Tijdens deze les hebben we visueel onderzoek gedaan. We moesten posters zoeken die passen bij de sfeerwoorden van ons idee voor de Digital Garden. Deze posters hebben we verzameld en in Miro gezet.
+
+Daarna hebben we verschillende schetsen gemaakt met de Crazy 8-methode. Hiermee heb ik verschillende ideeën bedacht en uitgewerkt voor mijn website.
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/810c0b4c-a4ad-4b66-beba-039ab3aebd3d" />
-Hier heb ik de Crazy 8 toegepast om te kijken wat ik wil maken voor mijn Digital Garden. Liz, Hanaa en Shaijah vonden allebei nummer 2 en 7 goed. Daarom ga ik kijken of ik beide ideeën kan maken.
-
 <img width="500" height="500" alt="4" src="https://github.com/user-attachments/assets/6c4a9afd-a893-47b8-afda-7556ef3550de" />
 <img width="500" height="500" alt="5" src="https://github.com/user-attachments/assets/09fa9c04-2f2c-4876-9f67-9cd721d6406b" />
 
