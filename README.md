@@ -61,13 +61,18 @@ ________________________________________________________________________________
 
 
 
+____________________________________________________________________________________________________________________________________________________________________
 
 20 nov 
+____________________________________________________________________________________________________________________________________________________________________
+<img width="600" height="600" alt="download20261205085344" src="https://github.com/user-attachments/assets/2db3e4cc-8a7d-4b8b-9fb7-f5bc8371c12c" />
+Vandaag ben ik begonnen met mijn Digital Garden. Als eerste heb ik op de website Picrew mijn eigen personage gemaakt. Ik heb hiervoor gekozen omdat ik zelf niet zo goed ben in tekenen. Ik heb mijn personage in verschillende emoties gemaakt en elke afbeelding apart opgeslagen.
 
-<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/b3ba581d-8a83-49c7-843c-aeeb41527ce3" />
+Daarna heb ik de afbeeldingen door een pixelgenerator gehaald. Zo kregen ze meer de uitstraling van een pixelgame en leek mijn project meer op een echte game. Als laatste heb ik de afbeeldingen toegevoegd aan mijn project in Visual Studio Code.
+____________________________________________________________________________________________________________________________________________________________________
 
 
-<img width="2048" height="782" alt="image" src="https://github.com/user-attachments/assets/813fd5df-7210-4563-ba2d-04a07caac7d9" />
+
 
 
 23 nov
@@ -95,6 +100,9 @@ ________________________________________________________________________________
 
 
 
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/b3ba581d-8a83-49c7-843c-aeeb41527ce3" />
 
+
+<img width="2048" height="782" alt="image" src="https://github.com/user-attachments/assets/813fd5df-7210-4563-ba2d-04a07caac7d9" />
 
 
