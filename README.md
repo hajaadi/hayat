@@ -2,13 +2,16 @@ ________________________________________________________________________________
 9 nov 
 ___________________________________________________________________________________________________________________________________________________________________
 Wat is een source hosting platform is en voor welke heb jij gekozen?
+
 Tijdens mijn vorige opleiding hebben we vooral met GitHub gewerkt. We hebben ook met GitLab gewerkt, maar zelf vind ik GitHub fijner en prettiger om mee te werken.
 
 Welke domeinnaam heb jij gekozen en hoe heb je die gekoppeld aan jouw pagina?
+
 Hajaad in plaats van Hayat. Mijn vader heeft vroeger per ongeluk een i toegevoegd door een spellingsfoutje te maken maar eigenlijk is het best cute want Hayati (حياتي) betekent 'mijn leven' in het Arabisch. Het wordt ook gebruikt als een lieve, romantische aanspreekvorm, een beetje zoals 'mijn liefje' of 'mijn schat'. 
 
 Hoe kan je aanpassingen aan jouw pagina maken en hoe zorg je er voor dat die op het web gepubliceerd worden?
-Ja gewoon pullen pushen etc toch
+
+Ja gewoon pullen pushen etc toch.
 ___________________________________________________________________________________________________________________________________________________________________
 12 nov hier was ik ziek ik ga later maken
 13 nov hier was ik ziek ik ga later maken
