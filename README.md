@@ -65,10 +65,18 @@ ________________________________________________________________________________
 
 20 nov 
 ____________________________________________________________________________________________________________________________________________________________________
-<img width="600" height="600" alt="download20261205085344" src="https://github.com/user-attachments/assets/2db3e4cc-8a7d-4b8b-9fb7-f5bc8371c12c" />
+<img width="300" height="300" alt="download20261205085344" src="https://github.com/user-attachments/assets/2db3e4cc-8a7d-4b8b-9fb7-f5bc8371c12c" />
+<img width="300" height="300" alt="download20261205004744" src="https://github.com/user-attachments/assets/23596547-0f67-4871-be67-72561114e6df" />
+<img width="300" height="300" alt="download20261205004353" src="https://github.com/user-attachments/assets/ab15ce49-b7d4-4a71-ae9c-b3c7775cfbc4" />
+<img width="300" height="300" alt="download20261205003735" src="https://github.com/user-attachments/assets/5c841933-bd4f-4144-83cd-6d90feaede54" />
+<img width="300" height="300" alt="download20261205002409" src="https://github.com/user-attachments/assets/25c3371a-1e63-48ec-bd7b-ffe423ac2a62" />
+
+
 Vandaag ben ik begonnen met mijn Digital Garden. Als eerste heb ik op de website Picrew mijn eigen personage gemaakt. Ik heb hiervoor gekozen omdat ik zelf niet zo goed ben in tekenen. Ik heb mijn personage in verschillende emoties gemaakt en elke afbeelding apart opgeslagen.
 
-Daarna heb ik de afbeeldingen door een pixelgenerator gehaald. Zo kregen ze meer de uitstraling van een pixelgame en leek mijn project meer op een echte game. Als laatste heb ik de afbeeldingen toegevoegd aan mijn project in Visual Studio Code.
+Daarna heb ik de afbeeldingen door een pixelgenerator gehaald. Zo kregen ze meer de uitstraling van een pixelgame en leek mijn project meer op een echte game. Later heb ik ook een achtergrond gevonden en deze door dezelfde pixelgenerator gehaald, zodat deze bij de stijl van mijn personage past.
+
+Als laatste heb ik alle afbeeldingen toegevoegd aan mijn project in Visual Studio Code.
 ____________________________________________________________________________________________________________________________________________________________________
 
 
