@@ -13,28 +13,14 @@ ________________________________________________________________________________
 ___________________________________________________________________________________________________________________________________________________________________
 Visual Research
 
-Tijdens deze les hebben we visueel onderzoek gedaan. We moesten posters zoeken die passen bij de sfeerwoorden van ons idee voor de Digital Garden. Deze posters hebben we verzameld en in Miro gezet.
-
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/810c0b4c-a4ad-4b66-beba-039ab3aebd3d" />
-Daarna hebben we de Crazy 8-methode gebruikt. Hiermee heb ik acht verschillende ideeën bedacht en geschetst voor mijn Digital Garden.
-Ik heb mijn ideeën ook aan Liz, Hanaa en Shaijah laten zien. Zij vonden idee 2 en 7 het leukst. Daarom wil ik kijken of ik deze twee ideeën kan combineren tot één website.
-
-
 <img width="500" height="500" alt="4" src="https://github.com/user-attachments/assets/6c4a9afd-a893-47b8-afda-7556ef3550de" />
 <img width="500" height="500" alt="5" src="https://github.com/user-attachments/assets/09fa9c04-2f2c-4876-9f67-9cd721d6406b" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/1c5fb5df-fad1-447c-bad5-6f1124b0a1ff" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/810c0b4c-a4ad-4b66-beba-039ab3aebd3d" />
 
-
-
-
-
-
-
-
-
-
-
-
-
+Tijdens deze les hebben we visueel onderzoek gedaan. We moesten posters zoeken die passen bij de sfeerwoorden van ons idee voor de Digital Garden. Deze posters hebben we verzameld en in Miro gezet. Ik heb daarna een moodboard gemaakt over mijn sfeerwoord/thema
+Daarna hebben we de Crazy 8-methode gebruikt. Hiermee heb ik acht verschillende ideeën bedacht en geschetst voor mijn Digital Garden.
+Ik heb mijn ideeën ook aan Liz, Hanaa en Shaijah laten zien. Zij vonden idee 2 en 7 het leukst. Daarom wil ik kijken of ik deze twee ideeën kan combineren tot één website.
 ____________________________________________________________________________________________________________________________________________________________________
 
 Practicum mooie kleuren en gradients:
@@ -98,8 +84,7 @@ ________________________________________________________________________________
 <img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/f33dc023-59e2-4972-afbb-0530adb8e931" />
 
 25 nov
-Hier heb ik een moodboard gemaakt 
-<img width="1022" height="817" alt="image" src="https://github.com/user-attachments/assets/1c5fb5df-fad1-447c-bad5-6f1124b0a1ff" />
+
 
 27 nov 
 
