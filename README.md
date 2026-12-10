@@ -1,8 +1,9 @@
 9 nov 
 12 nov
 13 nov
-
+___________________________________________________________________________________________________________________________________________________________________
 16 nov
+___________________________________________________________________________________________________________________________________________________________________
 Digitale garden idee:
 Otome Game Inspired
 Omdat ik mijn hele leven al een beetje fan ben van otome games wilde ik dit idee gebruiken voor mijn Digital Garden. Japanse otome games zijn games die in Japan zijn ontstaan. In deze games maak je verschillende keuzes waardoor je een bepaalde route of verhaal krijgt.
@@ -21,10 +22,10 @@ Visual Research
 Tijdens deze les hebben we visueel onderzoek gedaan. We moesten posters zoeken die passen bij de sfeerwoorden van ons idee voor de Digital Garden. Deze posters hebben we verzameld en in Miro gezet. Ik heb daarna een moodboard gemaakt over mijn sfeerwoord/thema
 Daarna hebben we de Crazy 8-methode gebruikt. Hiermee heb ik acht verschillende ideeën bedacht en geschetst voor mijn Digital Garden.
 Ik heb mijn ideeën ook aan Liz, Hanaa en Shaijah laten zien. Zij vonden idee 2 en 7 het leukst. Daarom wil ik kijken of ik deze twee ideeën kan combineren tot één website.
-____________________________________________________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________________________________________________
 
 Practicum mooie kleuren en gradients:
-____________________________________________________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________________________________________________
 Na de les ging ik voor het eerst en meteen voor het laatst naar een practicum. Het practicum ging over kleuren spelen en vooral over het aanpassen van vormen en kleuren met CSS, zoals gradients.
 
 Bij de eerste opdracht heb ik geprobeerd de voorbeelden na te maken, maar dan met een andere volgorde van kleuren. Daarna moesten we proberen om acht verschillende vlaggen te maken. Ik heb uiteindelijk de vlaggen van Nigeria, Frankrijk, Nederland, Colombia, Japan, België, Duitsland en Zweden geprobeerd te maken.
@@ -36,7 +37,7 @@ Bij de laatste had ik ook 2 van de animaties gemaakt maar ik weet zelf niet hoe 
 <img width="1917" height="810" alt="1" src="https://github.com/user-attachments/assets/6fe0ca6f-d501-4d90-9881-421e70f9546e" />
 <img width="1627" height="602" alt="3" src="https://github.com/user-attachments/assets/51fd3a9b-41f9-4719-8e70-3741fd11be3c" />
 <img width="1695" height="605" alt="2" src="https://github.com/user-attachments/assets/2382fec9-c35f-4f4e-8071-05ff339fe96c" />
-____________________________________________________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________________________________________________
 
 
 
