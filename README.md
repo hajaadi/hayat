@@ -70,13 +70,22 @@ ________________________________________________________________________________
 <img width="300" height="300" alt="download20261205004353" src="https://github.com/user-attachments/assets/ab15ce49-b7d4-4a71-ae9c-b3c7775cfbc4" />
 <img width="300" height="300" alt="download20261205003735" src="https://github.com/user-attachments/assets/5c841933-bd4f-4144-83cd-6d90feaede54" />
 <img width="300" height="300" alt="download20261205002409" src="https://github.com/user-attachments/assets/25c3371a-1e63-48ec-bd7b-ffe423ac2a62" />
+<img width="235" height="246" alt="image" src="https://github.com/user-attachments/assets/1ba986b4-caac-4bf3-9215-45e813c6d8dd" />
+<img width="1871" height="667" alt="image" src="https://github.com/user-attachments/assets/4b14a5a4-052f-4960-85ba-863fb16262c3" />
+<img width="580" height="772" alt="image" src="https://github.com/user-attachments/assets/f33e9c8b-89aa-40cc-8810-3394d229c61b" />
+
+
 
 
 Vandaag ben ik begonnen met mijn Digital Garden. Als eerste heb ik op de website Picrew mijn eigen personage gemaakt. Ik heb hiervoor gekozen omdat ik zelf niet zo goed ben in tekenen. Ik heb mijn personage in verschillende emoties gemaakt en elke afbeelding apart opgeslagen.
 
 Daarna heb ik de afbeeldingen door een pixelgenerator gehaald. Zo kregen ze meer de uitstraling van een pixelgame en leek mijn project meer op een echte game. Later heb ik ook een achtergrond gevonden en deze door dezelfde pixelgenerator gehaald, zodat deze bij de stijl van mijn personage past.
 
-Als laatste heb ik alle afbeeldingen toegevoegd aan mijn project in Visual Studio Code.
+Daarna heb ik mijn afbeeldingen in een container geplaatst. Met CSS heb ik de container aangepast, zodat alles netjes onder elkaar staat en in het midden van de pagina komt te staan.
+
+Ik heb de achtergrond van het vakje een lichtroze/witte kleur gegeven en een roze rand toegevoegd. Ook heb ik de hoeken afgerond, zodat het er mooier uitziet. Met padding heb ik ruimte aan de binnenkant gemaakt en met margin ruimte aan de buitenkant.
+
+Als laatste heb ik mijn afbeeldingen afgeronde hoeken gegeven en de grootte aangepast naar 200 bij 200 pixels.
 ____________________________________________________________________________________________________________________________________________________________________
 
 
