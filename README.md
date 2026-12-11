@@ -107,17 +107,18 @@ ________________________________________________________________________________
 <img width="1160" height="746" alt="image" src="https://github.com/user-attachments/assets/a150c20c-c78e-4a65-9b6a-c00a77b509ca" />
 <img width="836" height="861" alt="image" src="https://github.com/user-attachments/assets/28c4c461-e2cd-4105-b68f-82b4ac82ed7c" />
 
-Vandaag heb ik feedback gekregen op mijn website. Ik dacht eerst dat we gewoon een website moesten maken en dat de dingen die we tijdens de lessen leerden vooral tips waren. Maar blijkbaar moesten we ook een aantal van deze technieken in onze website verwerken.
+Vandaag hebHier hebben we de tweede bi-weekly Geek-bladen tijdens de les ingevuld. Dit heb ik samen met Shaijah en Serenity gedaan. Later hebben we ook verder gewerkt aan de bladen van een andere groep.
+ daaarna kreeg ik feedback gekregen op mijn website. Ik dacht eerst dat we gewoon een website moesten maken en dat de dingen die we tijdens de lessen leerden vooral tips waren. Maar blijkbaar moesten we ook een aantal van deze technieken in onze website verwerken.
 
 Daarom moest ik mijn website opnieuw aanpassen. Het is op dit moment nog een beetje rommelig, maar ik heb al een paar onderdelen uit de lessen toegevoegd. Bijvoorbeeld de Grid-layout en de light- en darkmode. Ik moet nog verder werken aan de website om alles netjes te maken. Wat mijn idee is? weet ik echt niet aha
-
-
+___________________________________________________________________________________________________________________________________________________________________
+7 dec
 ___________________________________________________________________________________________________________________________________________________________________
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/fc64d5c3-45e5-464a-a827-7d7c4fb1eb4b" />
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/849591e8-1afa-4929-8ba5-7a3e3f0a9a00" />
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/60b69e9f-bca9-4b16-8c53-1d5a2807d9a8" />
 
-
+Vandaag hebben we tijdens de les de tweede bi-weekly Geek-bladen ingevuld. Dit heb ik samen met Shaijah en Serenity gedaan. Later hebben we ook verder gewerkt aan de bladen van een andere groep.
 
 
 <img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/b3ba581d-8a83-49c7-843c-aeeb41527ce3" />
