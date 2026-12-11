@@ -1,0 +1,71 @@
+@font-face {
+  font-family: 'QuickKiss';
+  src: url('fonts/QuickKissPersonalUse-PxlZ.woff2') format('woff2'),
+       url('fonts/QuickKissPersonalUse-PxlZ.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+html {
+	color-scheme:light dark;
+
+	--background:light-dark(Pink, Crimson);
+	--color:light-dark(Maroon, black);
+
+	--background-button:light-dark(Crimson, Maroon);
+	--color-button:light-dark(White, White);
+
+	accent-color:light-dark(Crimson, White);
+}
+
+
+html:has([value="light-theme"]:checked) {
+	color-scheme:light;
+}
+
+html:has([value="dark-theme"]:checked) {
+	color-scheme:dark;
+}
+
+
+
+body {
+	background-color:var(--background);
+	color:var(--color);
+	margin: 0;
+	padding: 0;
+}
+
+h1 {
+  font-family: 'QuickKiss', cursive, sans-serif;
+}
+img {
+  width: 250px; 
+  height: auto; 
+}
+button {
+   background-color:green;
+   color:var(--color-button);
+   border:3px solid black;
+   padding:10px 20px;
+   border-radius:5px;
+   cursor:pointer;
+   font-size:16px;
+   transition:background-color 0.3s, color 0.3s;
+}
+button:hover {
+   background-color:Maroon;
+}
+ul {
+    background-color:white;
+    border-radius:5px;
+    border:1px solid black;
+	display:grid;
+      width: 250px; 
+
+	grid-template-columns:1fr 1fr 1fr;
+	gap:1em;
+}
+
