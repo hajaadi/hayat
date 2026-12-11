@@ -100,7 +100,15 @@ ________________________________________________________________________________
 ____________________________________________________________________________________________________________________________________________________________________
 30 nov
 ___________________________________________________________________________________________________________________________________________________________________
-7 dec
+4 dec
+<img width="523" height="268" alt="image" src="https://github.com/user-attachments/assets/0a184374-4c6e-4c72-8c17-3b015af5711a" />
+
+
+Vandaag heb ik feedback gekregen op mijn website. Ik dacht eerst dat we gewoon een website moesten maken en dat de dingen die we tijdens de lessen leerden vooral tips waren. Maar blijkbaar moesten we ook een aantal van deze technieken in onze website verwerken.
+
+Daarom moest ik mijn website opnieuw aanpassen. Het is op dit moment nog een beetje rommelig, maar ik heb al een paar onderdelen uit de lessen toegevoegd. Bijvoorbeeld de Grid-layout en de light- en darkmode. Ik moet nog verder werken aan de website om alles netjes te maken.
+
+
 ___________________________________________________________________________________________________________________________________________________________________
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/fc64d5c3-45e5-464a-a827-7d7c4fb1eb4b" />
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/849591e8-1afa-4929-8ba5-7a3e3f0a9a00" />
