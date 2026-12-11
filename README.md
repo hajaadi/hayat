@@ -1,3 +1,7 @@
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/b3ba581d-8a83-49c7-843c-aeeb41527ce3" />
+
+
+<img width="2048" height="782" alt="image" src="https://github.com/user-attachments/assets/813fd5df-7210-4563-ba2d-04a07caac7d9" />
 ___________________________________________________________________________________________________________________________________________________________________
 9 nov 
 ___________________________________________________________________________________________________________________________________________________________________
@@ -114,16 +118,10 @@ Daarom moest ik mijn website opnieuw aanpassen. Het is op dit moment nog een bee
 ___________________________________________________________________________________________________________________________________________________________________
 7 dec
 ___________________________________________________________________________________________________________________________________________________________________
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/fc64d5c3-45e5-464a-a827-7d7c4fb1eb4b" />
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/849591e8-1afa-4929-8ba5-7a3e3f0a9a00" />
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/60b69e9f-bca9-4b16-8c53-1d5a2807d9a8" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/fc64d5c3-45e5-464a-a827-7d7c4fb1eb4b" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/849591e8-1afa-4929-8ba5-7a3e3f0a9a00" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/60b69e9f-bca9-4b16-8c53-1d5a2807d9a8" />
 
 Vandaag hebben we tijdens de les de tweede bi-weekly Geek-bladen ingevuld. Dit heb ik samen met Shaijah en Serenity gedaan. Later hebben we ook verder gewerkt aan de bladen van een andere groep.
-
-
-<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/b3ba581d-8a83-49c7-843c-aeeb41527ce3" />
-
-
-<img width="2048" height="782" alt="image" src="https://github.com/user-attachments/assets/813fd5df-7210-4563-ba2d-04a07caac7d9" />
 
 
