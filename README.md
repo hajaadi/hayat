@@ -119,5 +119,10 @@ ________________________________________________________________________________
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/60b69e9f-bca9-4b16-8c53-1d5a2807d9a8" />
 
 Vandaag hebben we tijdens de les de tweede bi-weekly Geek-bladen ingevuld. Dit heb ik samen met Shaijah en Serenity gedaan. Later hebben we ook verder gewerkt aan de bladen van een andere groep.
+___________________________________________________________________________________________________________________________________________________________________
+11 dec
+___________________________________________________________________________________________________________________________________________________________________
+<img width="682" height="512" alt="image" src="https://github.com/user-attachments/assets/d532e426-11df-4989-b8a1-f314ee5df97f" />
+Hier heb ik mijn eerste zelfevulatie ingevuld 
 
 
