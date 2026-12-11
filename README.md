@@ -102,11 +102,14 @@ ________________________________________________________________________________
 ___________________________________________________________________________________________________________________________________________________________________
 4 dec
 <img width="523" height="268" alt="image" src="https://github.com/user-attachments/assets/0a184374-4c6e-4c72-8c17-3b015af5711a" />
-
+<img width="770" height="372" alt="image" src="https://github.com/user-attachments/assets/565a0429-69b0-4146-b56d-d8fc30d9bf3f" />
+<img width="802" height="722" alt="image" src="https://github.com/user-attachments/assets/a22a9415-aeb9-4f27-baff-ff171061eea7" />
+<img width="1160" height="746" alt="image" src="https://github.com/user-attachments/assets/a150c20c-c78e-4a65-9b6a-c00a77b509ca" />
+<img width="836" height="861" alt="image" src="https://github.com/user-attachments/assets/28c4c461-e2cd-4105-b68f-82b4ac82ed7c" />
 
 Vandaag heb ik feedback gekregen op mijn website. Ik dacht eerst dat we gewoon een website moesten maken en dat de dingen die we tijdens de lessen leerden vooral tips waren. Maar blijkbaar moesten we ook een aantal van deze technieken in onze website verwerken.
 
-Daarom moest ik mijn website opnieuw aanpassen. Het is op dit moment nog een beetje rommelig, maar ik heb al een paar onderdelen uit de lessen toegevoegd. Bijvoorbeeld de Grid-layout en de light- en darkmode. Ik moet nog verder werken aan de website om alles netjes te maken.
+Daarom moest ik mijn website opnieuw aanpassen. Het is op dit moment nog een beetje rommelig, maar ik heb al een paar onderdelen uit de lessen toegevoegd. Bijvoorbeeld de Grid-layout en de light- en darkmode. Ik moet nog verder werken aan de website om alles netjes te maken. Wat mijn idee is? weet ik echt niet aha
 
 
 ___________________________________________________________________________________________________________________________________________________________________
