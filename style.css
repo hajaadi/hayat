@@ -1,0 +1,146 @@
+@font-face {
+    font-family: 'pixel';
+    src: url('fonts/pixel.ttf') format('truetype');
+}
+
+
+html {
+	color-scheme:light dark;
+
+	--background:light-dark(Pink, Crimson);
+	--color:light-dark(Maroon, black);
+
+	--background-button:light-dark(Crimson, Maroon);
+	--color-button:light-dark(White, White);
+
+	accent-color:light-dark(Crimson, White);
+}
+
+
+html:has([value="light-theme"]:checked) {
+	color-scheme:light;
+}
+
+html:has([value="dark-theme"]:checked) {
+	color-scheme:dark;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #895129;
+    font-family: 'pixel', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+
+
+
+img {
+  width: 250px; 
+  height: auto; 
+  border-radius: 15px;
+  border: 5px solid black;
+}
+
+ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    place-items: center;
+    gap: 1em;
+    list-style-type: none;
+
+
+    background-image: radial-gradient(circle, #F8FB3F, #FC467A, rgb(33, 19, 14));
+    border: 5px solid black;
+
+    width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 1em;
+    background-image: radial-gradient(circle, #F8FB3F, #FC467A, rgb(33, 19, 14));
+        width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+
+
+.button {
+   display: block;
+   width: fit-content;
+   margin: 0 auto;
+
+   background-color: green;
+   color: var(--color-button);
+   border: 3px solid black;
+   padding: 10px 20px;
+   border-radius: 5px;
+   cursor: pointer;
+   font-size: 16px;
+   text-decoration: none;
+   
+   transition: background-color 0.3s, color 0.3s;
+}
+
+.button:hover {
+   background-color: Maroon;
+}
+
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background: white;
+    padding: 30px;
+    border: 2px solid #F8FB3F;
+    border-radius: 15px;
+
+    width: 70%;
+    max-width: 600px;
+    max-height: 70vh;
+
+    overflow-y: auto;
+}
+
+.popup:target {
+    display: block;
+}
+
+
+.lijstje {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.close {
+    background-color: pink;
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+}
